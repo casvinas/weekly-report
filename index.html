@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>采购工作周报 2026.12.07-12.13</title>
+<style>
+:root{--bg:#f5f5f7;--surface:#fff;--surface-soft:#fafafa;--text:#1d1d1f;--muted:#6e6e73;--line:#e5e5ea;--orange:#ff6900;--orange-soft:#fff1e7;--green:#1f9d55;--green-soft:#eaf8f0;--blue:#2f6fed;--blue-soft:#edf3ff;--red:#d92d20;--red-soft:#fff0ef;--yellow:#b7791f;--yellow-soft:#fff8e6;--shadow:0 12px 36px rgba(29,29,31,.07);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}button{font:inherit}
+.report{max-width:1180px;margin:0 auto;padding:28px 28px 72px}
+.topbar{position:sticky;top:0;z-index:20;backdrop-filter:blur(18px);background:rgba(245,245,247,.88);border-bottom:1px solid rgba(229,229,234,.8);margin:-28px -28px 28px;padding:14px 28px}
+.topbar-inner{max-width:1180px;margin:0 auto;display:flex;gap:20px;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font-weight:700}.brand-mark{width:28px;height:28px;border-radius:9px;background:var(--orange);display:grid;place-items:center;color:#fff;font-size:13px}
+.nav{display:flex;gap:6px;overflow:auto;padding:2px}.nav button{border:0;background:transparent;color:var(--muted);padding:8px 12px;border-radius:999px;cursor:pointer;white-space:nowrap}.nav button:hover,.nav button.active{background:var(--surface);color:var(--text);box-shadow:0 4px 14px rgba(29,29,31,.06)}
+.hero{background:linear-gradient(135deg,#fff 0%,#fff 58%,#fff7f1 100%);border:1px solid var(--line);border-radius:30px;padding:36px 38px;box-shadow:var(--shadow);display:flex;justify-content:space-between;gap:28px;align-items:flex-start}.eyebrow{color:var(--orange);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}h1{font-size:clamp(34px,5vw,58px);line-height:1.08;letter-spacing:-.05em;margin:8px 0 14px}.hero p{margin:0;color:var(--muted);max-width:720px;font-size:16px}.hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.chip{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--muted);font-size:13px}.chip strong{color:var(--text);font-weight:650}.hero-actions{display:flex;flex-direction:column;gap:10px;min-width:170px}
+.btn{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:14px;padding:11px 16px;cursor:pointer;transition:.2s ease;box-shadow:0 6px 18px rgba(29,29,31,.05)}.btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(29,29,31,.09)}.btn-primary{background:var(--orange);border-color:var(--orange);color:#fff;font-weight:700}
+.section{margin-top:34px;scroll-margin-top:86px}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:14px}.section-kicker{color:var(--orange);font-size:12px;font-weight:750;letter-spacing:.08em;text-transform:uppercase}h2{font-size:28px;letter-spacing:-.035em;margin:2px 0 0}.section-note{color:var(--muted);font-size:13px;max-width:560px;text-align:right}
+.grid{display:grid;gap:16px}.kpi-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}.kpi{padding:22px}.kpi-label{color:var(--muted);font-size:13px}.kpi-value{font-size:34px;font-weight:760;letter-spacing:-.045em;margin-top:8px;font-variant-numeric:tabular-nums}.kpi-foot{display:flex;justify-content:space-between;gap:10px;margin-top:14px;color:var(--muted);font-size:12px}.delta{font-weight:700}.delta.up{color:var(--green)}.delta.down{color:var(--red)}.delta.warn{color:var(--yellow)}
+.insight-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.insight{padding:22px;position:relative;overflow:hidden;cursor:pointer}.insight:after{content:"";position:absolute;right:-34px;top:-34px;width:100px;height:100px;border-radius:50%;background:var(--orange-soft)}.insight h3{margin:12px 0 8px;font-size:18px}.insight p{margin:0;color:var(--muted);font-size:14px}.icon-dot{width:34px;height:34px;border-radius:12px;display:grid;place-items:center;background:var(--orange-soft);color:var(--orange);font-weight:800;position:relative;z-index:1}
+.two-col{grid-template-columns:1.35fr .85fr}.panel{padding:24px}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:18px}.panel-title{font-size:17px;font-weight:720}.segmented{display:flex;background:var(--surface-soft);padding:4px;border-radius:12px;border:1px solid var(--line)}.segmented button{border:0;background:transparent;padding:7px 11px;border-radius:9px;color:var(--muted);cursor:pointer;font-size:13px}.segmented button.active{background:var(--surface);color:var(--text);box-shadow:0 3px 10px rgba(29,29,31,.08);font-weight:650}
+.chart-wrap{width:100%;min-height:300px}#trendChart{width:100%;height:auto;display:block}.chart-caption{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:12px;margin-top:8px}
+.bar-list{display:grid;gap:14px}.bar-row{display:grid;grid-template-columns:110px 1fr 88px;gap:12px;align-items:center;font-size:13px}.bar-track{height:12px;border-radius:999px;background:#f0f0f2;overflow:hidden}.bar-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--orange),#ff9a55)}.bar-value{text-align:right;font-variant-numeric:tabular-nums;font-weight:650}.subtle{color:var(--muted);font-size:12px}
+.progress-layout{display:grid;grid-template-columns:190px 1fr;gap:22px;align-items:center}.ring{width:170px;height:170px;border-radius:50%;background:conic-gradient(var(--orange) 0 94.34%,#f0f0f2 94.34% 100%);display:grid;place-items:center;margin:auto;position:relative}.ring:before{content:"";width:126px;height:126px;border-radius:50%;background:var(--surface);position:absolute}.ring-inner{position:relative;text-align:center}.ring-value{font-size:32px;font-weight:780;letter-spacing:-.05em}.ring-label{color:var(--muted);font-size:12px}.mini-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.mini-stat{background:var(--surface-soft);border:1px solid var(--line);border-radius:16px;padding:14px}.mini-stat strong{display:block;font-size:22px}.mini-stat span{color:var(--muted);font-size:12px}
+.stack{display:grid;gap:12px}.list-card{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--surface-soft)}.list-card h4{margin:0 0 6px;font-size:15px}.list-card p{margin:0;color:var(--muted);font-size:13px}.badge{display:inline-flex;align-items:center;border-radius:999px;padding:5px 9px;font-size:12px;font-weight:700}.badge.red{background:var(--red-soft);color:var(--red)}.badge.green{background:var(--green-soft);color:var(--green)}.badge.blue{background:var(--blue-soft);color:var(--blue)}.badge.orange{background:var(--orange-soft);color:var(--orange)}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:18px;background:var(--surface)}table{width:100%;border-collapse:collapse;min-width:720px}th,td{padding:13px 15px;border-bottom:1px solid var(--line);text-align:left;font-size:13px}th{color:var(--muted);font-weight:650;background:#fafafa;position:sticky;top:0}tr:last-child td{border-bottom:0}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}tr.total td{background:#fff8f3;font-weight:750}.expand-row{display:flex;justify-content:center;margin-top:14px}.hidden{display:none!important}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.tab{border:1px solid var(--line);background:var(--surface);color:var(--muted);padding:9px 14px;border-radius:999px;cursor:pointer}.tab.active{background:var(--text);border-color:var(--text);color:#fff;font-weight:650}.tab-panel{display:none}.tab-panel.active{display:block}
+.timeline{display:grid;gap:14px}.timeline-item{display:grid;grid-template-columns:110px 1fr;gap:16px}.timeline-date{color:var(--orange);font-weight:750;font-size:13px;padding-top:16px}.timeline-body{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:0 8px 24px rgba(29,29,31,.04)}.timeline-body h4{margin:0 0 8px;font-size:15px}.timeline-body p{margin:0;color:var(--muted);font-size:13px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:0 18px;box-shadow:0 8px 24px rgba(29,29,31,.04)}summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:700}summary::-webkit-details-marker{display:none}summary:after{content:"＋";float:right;color:var(--orange)}details[open] summary:after{content:"－"}details .details-body{padding:0 0 18px;color:var(--muted);font-size:13px}
+.risk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.risk-card{padding:20px;border-left:4px solid var(--red)}.risk-card.medium{border-left-color:var(--yellow)}.risk-card h3{margin:10px 0 8px;font-size:17px}.risk-card p{margin:6px 0;color:var(--muted);font-size:13px}.risk-card strong{color:var(--text)}
+.plan-card{padding:22px}.plan-list{display:grid;gap:10px;margin:0;padding:0;list-style:none}.plan-list li{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;background:var(--surface-soft);border:1px solid var(--line);border-radius:14px;font-size:13px}.plan-list li:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--orange);margin-top:7px;flex:0 0 auto}
+.footer{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;color:var(--muted);font-size:12px}
+@media (max-width:980px){.kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two-col,.risk-grid{grid-template-columns:1fr}.section-note{text-align:left}.hero{flex-direction:column}.hero-actions{flex-direction:row}}
+@media (max-width:640px){.report{padding:18px 16px 56px}.topbar{margin:-18px -16px 22px;padding:12px 16px}.topbar-inner{align-items:flex-start;flex-direction:column;gap:10px}.nav{width:100%}.hero{padding:26px 22px;border-radius:24px}.kpi-grid,.insight-grid{grid-template-columns:1fr}.progress-layout{grid-template-columns:1fr}.bar-row{grid-template-columns:84px 1fr 72px}.timeline-item{grid-template-columns:1fr}.timeline-date{padding-top:0}.hero-actions{flex-direction:column}}
+@media print{@page{size:A4;margin:12mm}body{background:#fff}.topbar,.hero-actions,.segmented,.expand-row,.tabs{display:none!important}.report{max-width:none;padding:0}.card,.timeline-body,details,.table-wrap{box-shadow:none;break-inside:avoid}.section{break-inside:avoid;margin-top:22px}.tab-panel{display:block!important}details{border-color:#ccc}details .details-body{display:block!important}a{text-decoration:none}}
+</style>
+</head>
+<body>
+<div class="report" id="report">
+<header class="topbar"><div class="topbar-inner"><div class="brand"><span class="brand-mark">周</span><span>采购工作周报</span></div><nav class="nav" aria-label="报告导航"><button class="active" data-target="overview">概览</button><button data-target="trend">趋势</button><button data-target="batch">批次</button><button data-target="logistics">物流</button><button data-target="worklog">进展</button><button data-target="risk">风险</button><button data-target="plan">计划</button></nav></div></header>
+<section class="hero" id="overview"><div><div class="eyebrow">Procurement Weekly Report</div><h1>采购工作周报<br><span style="color:var(--orange)">2026.12.07–12.13</span></h1><p>以“结论先行、数据渐进展开”的方式呈现本周下单金额、批次推进、在途物流、重点工作与风险计划。</p><div class="hero-meta"><span class="chip">统计区间 <strong>2026-12-07 至 2026-12-13</strong></span><span class="chip">统计日 <strong>2026-12-14</strong></span><span class="chip">上周基准 <strong>2026.11.30–12.06</strong></span></div></div><div class="hero-actions"><button class="btn btn-primary" id="exportPdf">导出 PDF</button><button class="btn" id="printView">打印预览</button></div></section>
+<section class="section"><div class="section-head"><div><div class="section-kicker">At a glance</div><h2>本周核心指标</h2></div><div class="section-note">首屏只保留最需要关注的 4 个数字，明细在后续章节按需展开。</div></div><div class="grid kpi-grid">
+<article class="card kpi"><div class="kpi-label">本周下单金额</div><div class="kpi-value">¥468,852.88</div><div class="kpi-foot"><span>上周 ¥412,957.39</span><span class="delta up">+13.5%</span></div></article>
+<article class="card kpi"><div class="kpi-label">批次完成率</div><div class="kpi-value">52.4%</div><div class="kpi-foot"><span>完成 11 / 计划 21 批</span><span class="delta down">近六周最低</span></div></article>
+<article class="card kpi"><div class="kpi-label">有效在途</div><div class="kpi-value">54</div><div class="kpi-foot"><span>全表 55 批，公式异常 1 批</span><span style="color:var(--blue);font-weight:700">最新快照</span></div></article>
+<article class="card kpi"><div class="kpi-label">在途异常率</div><div class="kpi-value">20.4%</div><div class="kpi-foot"><span>异常 11 / 有效 54 批</span><span class="delta down">较上周 +8.2pp</span></div></article>
+</div></section>
+<section class="section"><div class="section-head"><div><div class="section-kicker">Key takeaways</div><h2>四句话看懂本周</h2></div><div class="section-note">将周报长段落压缩为可扫描的结论卡片，点击卡片可查看对应章节。</div></div><div class="grid insight-grid">
+<article class="card insight" data-jump="trend"><div class="icon-dot">01</div><h3>总额冲高，但由哈萨克单极拉动</h3><p>本周 468,852.88 元创近五周新高；哈萨克单项目 262,195.10 元，占 55.92%。</p></article>
+<article class="card insight" data-jump="batch"><div class="icon-dot">02</div><h3>完成率跌至 52.4%</h3><p>10 批滞留审批 3–4 天，缺口来自审批而非下单执行。</p></article>
+<article class="card insight" data-jump="logistics"><div class="icon-dot">03</div><h3>在途异常率升至 20.4%</h3><p>较上周 12.2% 恶化 8.2pp；新增异常 6 批，哈萨克占 4 批。</p></article>
+</div></section>
+<section class="section" id="trend"><div class="section-head"><div><div class="section-kicker">Order trend</div><h2>下单金额与结构</h2></div><div class="section-note">近四周走势帮助识别冲高来源，项目贡献展示本周集中度。</div></div><div class="grid two-col">
+<article class="card panel"><div class="panel-head"><div class="panel-title">近四周下单金额</div><span class="badge orange">单位：元</span></div><div class="chart-wrap"><svg id="trendChart" viewBox="0 0 760 320" role="img" aria-label="近四周下单金额趋势图"></svg></div><div class="chart-caption"><span>本周 ¥468,852.88</span><span>环比 +13.5%</span></div></article>
+<article class="card panel"><div class="panel-head"><div class="panel-title">本周项目贡献</div><span class="badge blue">8 / 14 个项目有下单</span></div><div class="bar-list">
+<div class="bar-row"><span>哈萨克</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-value">262,195</span></div>
+<div class="bar-row"><span>马来</span><div class="bar-track"><div class="bar-fill" style="width:33.9%"></div></div><span class="bar-value">88,767</span></div>
+<div class="bar-row"><span>墨西哥·俏贝丽</span><div class="bar-track"><div class="bar-fill" style="width:21.5%"></div></div><span class="bar-value">56,396</span></div>
+<div class="bar-row"><span>俏贝丽·马来</span><div class="bar-track"><div class="bar-fill" style="width:7.8%"></div></div><span class="bar-value">20,451</span></div>
+<div class="bar-row"><span>俏贝丽·泰国</span><div class="bar-track"><div class="bar-fill" style="width:7.6%"></div></div><span class="bar-value">19,809</span></div>
+</div><p class="subtle" style="margin-top:18px">哈萨克、马来、墨西哥俏贝丽三项合计 86.88%；俏贝丽系四项合计 61,283.32 元，环比 -41.1%。</p></article>
+</div></section>
+<section class="section"><div class="section-head"><div><div class="section-kicker">Project mix</div><h2>项目分项</h2></div><div class="section-note">默认展示 TOP 5，完整项目明细可展开查看。</div></div><article class="card panel"><div class="bar-list">
+<div class="bar-row"><span>哈萨克</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-value">262,195</span></div>
+<div class="bar-row"><span>马来</span><div class="bar-track"><div class="bar-fill" style="width:33.9%"></div></div><span class="bar-value">88,767</span></div>
+<div class="bar-row"><span>墨西哥·俏贝丽</span><div class="bar-track"><div class="bar-fill" style="width:21.5%"></div></div><span class="bar-value">56,396</span></div>
+<div class="bar-row"><span>俏贝丽·马来</span><div class="bar-track"><div class="bar-fill" style="width:7.8%"></div></div><span class="bar-value">20,451</span></div>
+<div class="bar-row"><span>俏贝丽·泰国</span><div class="bar-track"><div class="bar-fill" style="width:7.6%"></div></div><span class="bar-value">19,809</span></div>
+</div><div class="expand-row"><button class="btn" id="toggleProjects">展开全部项目</button></div><div id="projectTable" class="hidden" style="margin-top:16px"><div class="table-wrap"><table><thead><tr><th>项目</th><th class="num">本周金额</th><th class="num">占比</th><th class="num">环比</th><th>变化说明</th></tr></thead><tbody>
+<tr><td>哈萨克</td><td class="num">262,195.10</td><td class="num">55.92%</td><td class="num" style="color:var(--green)">新增</td><td>本周第一大项，对应 10 个采购批次</td></tr>
+<tr><td>马来</td><td class="num">88,766.56</td><td class="num">18.93%</td><td class="num" style="color:var(--red)">-20.8%</td><td>高位回落但仍居第二</td></tr>
+<tr><td>墨西哥（俏贝丽）</td><td class="num">56,395.86</td><td class="num">12.03%</td><td class="num" style="color:var(--green)">新增</td><td>由 0 恢复，本周第三大项</td></tr>
+<tr><td>俏贝丽·马来</td><td class="num">20,451.42</td><td class="num">4.36%</td><td class="num" style="color:var(--green)">+7.5%</td><td>小幅增长</td></tr>
+<tr><td>俏贝丽·泰国</td><td class="num">19,808.52</td><td class="num">4.22%</td><td class="num" style="color:var(--red)">-66.6%</td><td>自高位大幅回落</td></tr>
+<tr><td>俏贝丽·菲律宾</td><td class="num">15,529.90</td><td class="num">3.31%</td><td class="num" style="color:var(--green)">+74.6%</td><td>俏贝丽系中唯一明显回升</td></tr>
+<tr><td>俏贝丽·越南</td><td class="num">5,493.48</td><td class="num">1.17%</td><td class="num" style="color:var(--red)">-67.1%</td><td>回落</td></tr>
+<tr><td>菲律宾·尔木萄</td><td class="num">212.04</td><td class="num">0.05%</td><td class="num" style="color:var(--green)">新增</td><td>首次出现的零星下单</td></tr>
+<tr><td>墨西哥</td><td class="num">0.00</td><td class="num">0.00%</td><td class="num" style="color:var(--red)">-100.0%</td><td>上周 196,829.00，本周归零</td></tr>
+<tr class="total"><td>合计</td><td class="num">468,852.88</td><td class="num">99.99%</td><td class="num" style="color:var(--green)">+13.5%</td><td>分项加总与汇总字段一致</td></tr>
+</tbody></table></div></div></article></section>
+<section class="section" id="batch"><div class="section-head"><div><div class="section-kicker">Batch progress</div><h2>采购批次推进</h2></div><div class="section-note">完成率连续第二周下滑，缺口全部来自审批滞留。</div></div><div class="grid two-col">
+<article class="card panel"><div class="progress-layout"><div class="ring" style="background:conic-gradient(var(--orange) 0 52.4%,#f0f0f2 52.4% 100%)"><div class="ring-inner"><div class="ring-value">52.4%</div><div class="ring-label">完成率</div></div></div><div><div class="mini-stats"><div class="mini-stat"><strong>21</strong><span>计划批次</span></div><div class="mini-stat"><strong>11</strong><span>下单完成</span></div><div class="mini-stat"><strong style="color:var(--red)">10</strong><span>未完成</span></div></div><p class="subtle" style="margin-top:16px">此前五周为 100%、100%、100%、100%、92.9%；本周首次跌破六成。</p></div></div><div style="margin-top:24px"><div class="panel-title" style="margin-bottom:12px">完成率走势</div><div class="bar-list">
+<div class="bar-row"><span>11/02 周</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-value">100%</span></div>
+<div class="bar-row"><span>11/09 周</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-value">100%</span></div>
+<div class="bar-row"><span>11/16 周</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-value">100%</span></div>
+<div class="bar-row"><span>11/23 周</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-value">100%</span></div>
+<div class="bar-row"><span>11/30 周</span><div class="bar-track"><div class="bar-fill" style="width:92.9%"></div></div><span class="bar-value">92.9%</span></div>
+<div class="bar-row"><span>12/07 周</span><div class="bar-track"><div class="bar-fill" style="width:52.4%"></div></div><span class="bar-value">52.4%</span></div>
+</div></div></article>
+<article class="card panel"><div class="panel-head"><div class="panel-title">审批堵点</div><span class="badge red">10 批滞留</span></div><div class="stack">
+<div class="list-card"><h4>提交审批 5 批</h4><p>MCGQ029、KAZ388/389/390/392，均 12.11 提交，宾哥审批字段为空，滞留 3 天。</p></div>
+<div class="list-card"><h4>财务审批 4 批</h4><p>KAZ387、KAZ391、THQ116、PHLQ090，分别滞留 4、3、4、4 天。</p></div>
+<div class="list-card"><h4>宾哥审批 1 批</h4><p>MYQ128，12.10 提交，滞留 4 天；上周遗留 cw1258 已滞留 10 天。</p></div>
+</div><p class="subtle" style="margin-top:16px">11 批已提交批次全部走完审批链；缺口来自审批状态未流转。</p></article>
+</div></section>
+<section class="section" id="logistics"><div class="section-head"><div><div class="section-kicker">In-transit logistics</div><h2>在途物流监控</h2></div><div class="section-note">异常率较上周恶化 8.2pp，哈萨克异常集中且备注缺失。</div></div><div class="grid kpi-grid">
+<article class="card kpi"><div class="kpi-label">全表在途</div><div class="kpi-value">55</div><div class="kpi-foot"><span>公式异常 1 批（M168）</span></div></article>
+<article class="card kpi"><div class="kpi-label">有效在途</div><div class="kpi-value">54</div><div class="kpi-foot"><span>异常 11 批 / 正常 43 批</span></div></article>
+<article class="card kpi"><div class="kpi-label">有效货值</div><div class="kpi-value" style="font-size:27px">¥3,891,851</div><div class="kpi-foot"><span>本期无缺货值批次</span></div></article>
+<article class="card kpi"><div class="kpi-label">异常货值</div><div class="kpi-value" style="font-size:27px">¥355,036</div><div class="kpi-foot"><span>占有效货值 9.12%</span></div></article>
+</div><div class="grid risk-grid" style="margin-top:16px">
+<article class="card risk-card"><span class="badge red">高风险</span><h3>巴西 BP008</h3><p><strong>超期 212 天｜货值 190,787 元</strong></p><p>已赔付，继续跟进清关；较上周再增 7 天。</p></article>
+<article class="card risk-card"><span class="badge red">信息真空</span><h3>哈萨克 B387 / B388 / B390 / B391</h3><p><strong>超期 11 / 9 / 3 / 3 天｜合计 121,292.42 元</strong></p><p>均为立德物流，源表备注全部为空。</p></article>
+<article class="card risk-card medium"><span class="badge orange">节点到期</span><h3>墨西哥 M137 / M138</h3><p><strong>超期 20 / 18 天｜合计 12,282.60 元</strong></p><p>备注承诺 12/11 派送、12/8 到仓，节点已到期。</p></article>
+<article class="card risk-card medium"><span class="badge orange">新增异常</span><h3>本周新增 6 批异常</h3><p><strong>M145、M146、THP117、PHLP079、B390、B391</strong></p><p>合计货值 68,206.50 元，异常面从 6 批扩至 11 批。</p></article>
+</div><details style="margin-top:16px"><summary>展开：异常明细与本周变化</summary><div class="details-body"><div class="table-wrap"><table><thead><tr><th>项目</th><th>批次</th><th>物流商</th><th class="num">超期天数</th><th class="num">货值</th><th>最新进展</th></tr></thead><tbody>
+<tr><td>巴西</td><td>BP008</td><td>穗达</td><td class="num">212</td><td class="num">190,787.00</td><td>已赔付，继续跟进清关</td></tr>
+<tr><td>墨西哥俏贝丽</td><td>M137</td><td>美墨</td><td class="num">20</td><td class="num">6,253.92</td><td>预计 12/11 派送</td></tr>
+<tr><td>墨西哥俏贝丽</td><td>M138</td><td>中航</td><td class="num">18</td><td class="num">6,028.68</td><td>预计 12/8 到海外仓</td></tr>
+<tr><td>哈萨克</td><td>B387</td><td>立德</td><td class="num">11</td><td class="num">78,397.60</td><td>无备注</td></tr>
+<tr><td>哈萨克</td><td>B388</td><td>立德</td><td class="num">9</td><td class="num">5,361.82</td><td>无备注</td></tr>
+<tr><td>泰国俏贝丽</td><td>THP117</td><td>飞越</td><td class="num">6</td><td class="num">6,030.00</td><td>无备注</td></tr>
+<tr><td>墨西哥俏贝丽</td><td>M145</td><td>万国</td><td class="num">4</td><td class="num">6,450.00</td><td>12.8 已到物流仓，待上架</td></tr>
+<tr><td>哈萨克</td><td>B390</td><td>立德</td><td class="num">3</td><td class="num">34,133.00</td><td>无备注</td></tr>
+<tr><td>哈萨克</td><td>B391</td><td>立德</td><td class="num">3</td><td class="num">3,400.00</td><td>无备注</td></tr>
+<tr><td>菲律宾俏贝丽</td><td>PHLP079</td><td>顺兴达</td><td class="num">2</td><td class="num">2,168.00</td><td>无备注</td></tr>
+<tr><td>墨西哥俏贝丽</td><td>M146</td><td>美墨</td><td class="num">1</td><td class="num">16,025.50</td><td>预计 12/11 派送</td></tr>
+<tr class="total"><td>小计（11 批）</td><td>—</td><td>—</td><td class="num">—</td><td class="num">355,035.51</td><td>占有效货值 9.12%</td></tr>
+</tbody></table></div><p style="margin-top:12px">本周新增 12 批、退出 8 批、恶化 5 批、转正常 0 批；在途总数由 51 批增至 55 批。</p></div></details></section>
+<section class="section" id="worklog"><div class="section-head"><div><div class="section-kicker">Work log</div><h2>重点工作进展</h2></div><div class="section-note">按日折叠展示，12.13 周日源表无记录，不虚构补齐。</div></div><div class="timeline">
+<div class="timeline-item"><div class="timeline-date">12.07 周一</div><div class="timeline-body"><h4>周度固定动作与结款</h4><p>上周汇总、物流汇总、在途更新、管理层会议、采购建议、俏贝丽对接均完成；南洋袋鼠、嘉影祥晖-俄罗斯结款已提交飞书。</p></div></div>
+<div class="timeline-item"><div class="timeline-date">12.08 周二</div><div class="timeline-body"><h4>充值、头程与对账</h4><p>万国一件代发充值完成、立德头程完成；哈萨克一件代发对账部分推进，越南百世正清部分完成。</p></div></div>
+<div class="timeline-item"><div class="timeline-date">12.09 周三</div><div class="timeline-body"><h4>哈萨克下单与欠款报告</h4><p>哈萨克下单部分推进；供应商欠款实时更新报告部分完成；越南百世正清已签收，不再重复。</p></div></div>
+<div class="timeline-item"><div class="timeline-date">12.10 周四</div><div class="timeline-body"><h4>多项目下单与结款</h4><p>哈萨克、俏贝丽、马来下单及菲律宾-顺兴达 11 月运费结款完成；供应商欠款报告完成。</p></div></div>
+<div class="timeline-item"><div class="timeline-date">12.11 周五</div><div class="timeline-body"><h4>墨西哥俏贝丽下单与头程</h4><p>墨西哥俏贝丽、哈萨克青哥内裤、哈萨克新下单、万国头程完成；新顺顺-轩翔余额充值 500。</p></div></div>
+<div class="timeline-item"><div class="timeline-date">12.12 周六</div><div class="timeline-body"><h4>专项与长期项</h4><p>鑫宏头程完成；哈萨克化毛膏、马来正报、WB/MIMO 检查等长期项部分完成。</p></div></div>
+</div><details style="margin-top:16px"><summary>展开：工作日志说明</summary><div class="details-body">本周日志覆盖 12.07–12.12；12.13（周日）源表无记录，不虚构内容。</div></details></section>
+<section class="section" id="risk"><div class="section-head"><div><div class="section-kicker">Risk & actions</div><h2>持续跟进项与风险</h2></div><div class="section-note">高风险默认展开，中风险点击查看详情、影响与动作。</div></div><div class="grid risk-grid">
+<details class="risk-card" open><summary><span class="badge red">高风险</span> 巴西 BP008 清关久拖未结</summary><div class="details-body"><p><strong>事实：</strong>穗达海运，超期 212 天，货值 190,787 元，已赔付但清关未闭环。</p><p><strong>动作：</strong>采购与物流每周索要清关节点书面回复，法务确认赔付协议执行闭环。</p></div></details>
+<details class="risk-card" open><summary><span class="badge red">高风险</span> 批次完成率跌至 52.4%</summary><div class="details-body"><p><strong>事实：</strong>10 批滞留审批 3–4 天，5 批提交审批、4 批财务审批、1 批宾哥审批。</p><p><strong>动作：</strong>宾哥、财务即日完成审批，采购当日回执并回报新完成率。</p></div></details>
+<details class="risk-card" open><summary><span class="badge red">高风险</span> cw1258 跨周滞留 10 天</summary><div class="details-body"><p><strong>事实：</strong>12.04 提交后一直为宾哥审批，连续两周被点名。</p><p><strong>动作：</strong>单独催办并查明卡点，当日闭环。</p></div></details>
+<details class="risk-card" open><summary><span class="badge red">高风险</span> 哈萨克异常集中且无备注</summary><div class="details-body"><p><strong>事实：</strong>B387/B388/B390/B391 合计 121,292.42 元，备注全部为空。</p><p><strong>动作：</strong>向立德索取派仓预计日，采购当日回填源表备注。</p></div></details>
+<details class="risk-card medium"><summary><span class="badge orange">中风险</span> 墨西哥两批超期拉长</summary><div class="details-body"><p>M137 超期 20 天、M138 超期 18 天，备注承诺节点已到期，需实际派送/到仓结果。</p></div></details>
+<details class="risk-card medium"><summary><span class="badge orange">中风险</span> 本周新增 6 批异常</summary><div class="details-body"><p>M145、M146、THP117、PHLP079、B390、B391 合计货值 68,206.50 元；需逐批要节点。</p></div></details>
+<details class="risk-card medium"><summary><span class="badge orange">中风险</span> 三笔百万级大额批次</summary><div class="details-body"><p>M165、BP010、M152 合计约 292.9 万元，预计 2027 年 1–2 月派仓，长期占用资金。</p></div></details>
+<details class="risk-card medium"><summary><span class="badge orange">中风险</span> 数据缺口待补齐</summary><div class="details-body"><p>M168 装柜时间与货值为空；6 批异常备注为空；12.13 工作日志无记录；欠款报告待修正。</p></div></details>
+</div></section>
+<section class="section" id="plan"><div class="section-head"><div><div class="section-kicker">Next week</div><h2>下周计划</h2></div><div class="section-note">统计区间 2026.12.14–12.20，按 P0 / P1 / 日检切换。</div></div><article class="card plan-card"><div class="tabs" role="tablist" aria-label="下周计划优先级">
+<button class="tab active" data-tab="p0" role="tab" aria-selected="true">P0 · 必须闭环</button><button class="tab" data-tab="p1" role="tab" aria-selected="false">P1 · 持续推进</button><button class="tab" data-tab="daily" role="tab" aria-selected="false">每日 / 每周固定</button>
+</div><div class="tab-panel active" id="p0" role="tabpanel"><ul class="plan-list">
+<li>催办 10 批滞留审批，完成率拉回 100%。</li><li>cw1258 单独催办，查明卡点并当日闭环。</li><li>哈萨克 B387/B388/B390/B391 向立德索取派仓预计日并回填备注。</li><li>巴西 BP008 清关节点跟进与赔付协议执行确认。</li><li>12.15–12.18 到港批次提前安排派送与入仓。</li>
+</ul></div><div class="tab-panel" id="p1" role="tabpanel" hidden><ul class="plan-list">
+<li>墨西哥 M137/M145/M146 派送结果核销，M138 到仓节点跟踪。</li><li>哈萨克一件代发对账：青哥内裤、圳鸿待确认。</li><li>供应商欠款实时更新报告问题修正。</li><li>推进化毛膏兽医证、马来正报文件、WB/MIMO 检查等长期项。</li><li>补齐 M168、6 批异常备注、12.13 工作日志。</li>
+</ul></div><div class="tab-panel" id="daily" role="tabpanel" hidden><ul class="plan-list">
+<li>每日：万国一件代发检查、充值及仓租情况。</li><li>每日：马来在途库存检查并更新电子表。</li><li>每日：新顺顺-轩翔余额检查。</li><li>每周一：上周汇总、物流汇总、在途更新、管理层会议、采购建议、俏贝丽对接。</li>
+</ul></div></article></section>
+<section class="section"><div class="section-head"><div><div class="section-kicker">Data notes</div><h2>数据口径说明</h2></div><div class="section-note">默认折叠，仅在需要核对时展开。</div></div><details><summary>展开：数据源、筛选与复核口径</summary><div class="details-body"><p>数据源：每周下单金额表、采购批次表、在途物流表、工作日志；读取时间 2026-12-14 12:00。</p><p>本周按周开始日期 2026-12-07 定位，上周基准为 2026-11-30；批次按计划下单落在 12.07–12.13 筛选；在途取全表最新快照 55 行；日志覆盖 12.07–12.12。</p><p>全部占比、环比、完成率、异常率均自算。复核：本周分项加总 468,852.88 元与汇总一致；异常 11 批货值 355,035.51 元；异常率 11÷54=20.4%；完成率 11÷21=52.4%。</p></div></details></section>
+<footer class="footer"><span>佛山柏灵创联电子商务服务有限公司 · 崔国强</span><span>采购工作周报（2026.12.07–12.13） · 统计日 2026-12-14</span></footer>
+</div>
+<script>
+(function(){
+  const root=document.getElementById('report');
+  const navButtons=Array.from(root.querySelectorAll('.nav button'));
+  const sections=navButtons.map(btn=>document.getElementById(btn.dataset.target)).filter(Boolean);
+  navButtons.forEach(btn=>btn.addEventListener('click',()=>{const target=document.getElementById(btn.dataset.target);if(target)target.scrollIntoView({behavior:'smooth',block:'start'});}));
+  const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){navButtons.forEach(btn=>btn.classList.toggle('active',btn.dataset.target===entry.target.id));}});},{rootMargin:'-25% 0px -65% 0px',threshold:0});
+  sections.forEach(section=>observer.observe(section));
+  root.querySelectorAll('[data-jump]').forEach(card=>card.addEventListener('click',()=>{const target=document.getElementById(card.dataset.jump);if(target)target.scrollIntoView({behavior:'smooth',block:'start'});}));
+  const values=[250506.34,77231.83,412957.39,468852.88];
+  const labels=['11.16–11.22','11.23–11.29','11.30–12.06','12.07–12.13'];
+  function fmt(v){return Math.round(v).toLocaleString('zh-CN');}
+  function renderChart(){
+    const svg=document.getElementById('trendChart');const max=Math.max.apply(null,values)*1.14;
+    const width=760,height=320,left=56,right=20,top=24,bottom=54,plotW=width-left-right,plotH=height-top-bottom,slot=plotW/values.length,barW=Math.min(74,slot*.56);
+    let html='';
+    for(let i=0;i<5;i++){const y=top+plotH-(plotH*i/4);html+='<line x1="'+left+'" y1="'+y+'" x2="'+(width-right)+'" y2="'+y+'" stroke="#e5e5ea" stroke-width="1"/>';html+='<text x="'+(left-10)+'" y="'+(y+4)+'" text-anchor="end" fill="#8a8a8e" font-size="11">'+fmt(max*i/4)+'</text>';}
+    values.forEach((value,index)=>{const x=left+slot*index+(slot-barW)/2,barH=value/max*plotH,y=top+plotH-barH,fill=index===values.length-1?'#ff6900':'#ffd0b0';html+='<rect x="'+x+'" y="'+y+'" width="'+barW+'" height="'+barH+'" rx="10" fill="'+fill+'"><title>'+labels[index]+'：'+fmt(value)+' 元</title></rect>';html+='<text x="'+(x+barW/2)+'" y="'+(y-9)+'" text-anchor="middle" fill="#1d1d1f" font-size="12" font-weight="700">'+fmt(value)+'</text>';html+='<text x="'+(x+barW/2)+'" y="'+(height-24)+'" text-anchor="middle" fill="#6e6e73" font-size="11">'+labels[index].replace('–','/')+'</text>';});
+    html+='<line x1="'+left+'" y1="'+(top+plotH)+'" x2="'+(width-right)+'" y2="'+(top+plotH)+'" stroke="#c9c9ce" stroke-width="1.2"/>';svg.innerHTML=html;
+  }
+  renderChart();
+  const projectBtn=document.getElementById('toggleProjects'),projectTable=document.getElementById('projectTable');
+  projectBtn.addEventListener('click',()=>{const hidden=projectTable.classList.toggle('hidden');projectBtn.textContent=hidden?'展开全部项目':'收起全部项目';});
+  document.querySelectorAll('[data-tab]').forEach(tab=>tab.addEventListener('click',()=>{const id=tab.dataset.tab;document.querySelectorAll('[data-tab]').forEach(item=>{const active=item===tab;item.classList.toggle('active',active);item.setAttribute('aria-selected',active?'true':'false');});document.querySelectorAll('.tab-panel').forEach(panel=>{const active=panel.id===id;panel.classList.toggle('active',active);panel.hidden=!active;});}));
+  function printReport(){window.print();}
+  document.getElementById('exportPdf').addEventListener('click',printReport);
+  document.getElementById('printView').addEventListener('click',printReport);
+})();
+</script>
+</body>
+</html>
